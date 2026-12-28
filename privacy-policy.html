@@ -5,73 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
   <title>Wishword Privacy Policy / Política de privacidad</title>
-  <style>
-    :root {
-      --bg: #050510;
-      --surface: #0F0F22;
-      --text: #ECEBF5;
-      --text-secondary: #8E8CA8;
-      --green: #00FF88;
-      --purple: #B14AED;
-      --border: #21213E;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
-    .brand {
-      display: inline-block;
-      font-weight: 700;
-      font-size: 14px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      background: linear-gradient(90deg, var(--green), var(--purple));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      margin-bottom: 8px;
-    }
-    h1 { font-size: 32px; margin: 0 0 4px; }
-    .effective { color: var(--text-secondary); font-size: 15px; margin-bottom: 32px; }
-    h2 { font-size: 20px; margin: 36px 0 10px; }
-    p, li { color: var(--text); }
-    .lead {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--green);
-      border-radius: 12px;
-      padding: 16px 20px;
-    }
-    a { color: var(--green); }
-    strong { color: #fff; }
-    ul { padding-left: 22px; }
-    li { margin: 6px 0; }
-    .langs { margin: 0 0 28px; font-size: 15px; }
-    .langs a { margin-right: 14px; }
-    section + section { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--border); }
-    footer { margin-top: 48px; color: var(--text-secondary); font-size: 14px; border-top: 1px solid var(--border); padding-top: 20px; }
-  </style>
+  <meta name="description" content="What Wishword sends, what it keeps, and for how long." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="wrap">
-    <span class="brand">Wishword</span>
+    <p class="brand"><a href="https://wishword.app/">Wishword</a></p>
     <p class="langs"><a href="#en">English</a><a href="#es">Español</a></p>
 
     <section id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: October 10, 2026</p>
+    <p class="effective">Effective with version 1.1 (January 2027)</p>
 
     <p class="lead">
       Wishword (formerly WordGallows) is a hangman game by Juan Gracia. There are no accounts and no ads, and your game
       progress stays on your device. If you turn on AI categories, the app sends your language, your region setting and
       the categories you pick or type to our server, which asks Anthropic's Claude AI to make categories and words. The
-      app also sends anonymous gameplay statistics and crash reports, and any feedback you choose to send. None of it is
+      app also sends anonymous gameplay statistics and crash reports, and any feedback you choose to send. If you play in a friend room, the people in it see the name you type and the flag
+      of your country, and the room is deleted after 24 hours. None of it is
       linked to your identity, and the app sends no device identifier.
     </p>
 
@@ -93,13 +44,40 @@
     </ul>
     <p>Nothing else is sent: no name, email, account, contacts, location, advertising identifier or device identifier. Please do not type personal information into the category box.</p>
     <p><strong>Who processes it:</strong> our server, hosted by Cloudflare (which handles network data such as your IP address to deliver requests), and Anthropic, PBC, which runs the Claude model. Under Anthropic's commercial terms it may not train its models on this data. Anthropic deletes API requests within 30 days, unless a request is flagged for violating its usage policy or the law requires longer retention.</p>
-    <p><strong>What our server keeps:</strong> never the text you type. It keeps a daily request count per network address, stored as a one-way hash and deleted after 2 days; words it created for a category, under a one-way hash of the category, for up to 30 days; the day's suggested categories per language and region, for about a day; and a one-way hash of categories that were refused, for 7 days.</p>
+    <p><strong>What our server keeps:</strong> never the text you type for AI categories (friend rooms are explained below). It keeps a daily request count per network address, stored as a one-way hash and deleted after 2 days; words it created for a category, under a one-way hash of the category, for up to 30 days; the day's suggested categories per language and region, for about a day; and a one-way hash of categories that were refused, for 7 days.</p>
+
+    <h2>Gifts</h2>
+    <p>A gift is a 5-word puzzle about someone. If you ask AI to make it, the names, the memories you type (up to 400 characters), the occasion and your language go to our server and from there to Anthropic, only to make the words. Our server does not save them. Anthropic may keep the request for a limited time, as explained above. If you write the 5 words yourself, nothing goes to an AI; our server only checks them and your message against a list of blocked terms, and does not keep them.</p>
+    <p>The finished gift lives in the link you share, in the part after the <code>#</code>, which browsers do not send to any server. Anyone who has the link can open it. Please do not put personal information in a gift.</p>
+
+    <h2>Purchase</h2>
+    <p>Wishword Plus is a one-time purchase handled by Apple. We never see your payment details; the app only learns from Apple that the purchase exists.</p>
+
+    <h2>Friend rooms</h2>
+    <p>Friend rooms let you race friends on the same 5 words, in the app or on a web page opened from a link. There is no account. This is what happens to your data:</p>
+    <ul>
+      <li><strong>Your name.</strong> You type a name of 1 to 16 characters. Everyone in the room sees it. Our server keeps it only inside that room.</li>
+      <li><strong>Your country flag.</strong> Our server reads the country of your connection (an estimate from the network address) and shows its flag next to your name to everyone in the room. If the country is unknown, a small globe is shown. No city or precise location.</li>
+      <li><strong>The topic.</strong> If the host types a topic, it is sent to our server and from it to Anthropic, the same as for AI categories (see above), and shown to the room. For a classic topic, its name and the 5 words go to our server and the room, not to an AI.</li>
+      <li><strong>The words, your progress and your score</strong> are kept in the room, so the race and the podium work.</li>
+      <li><strong>Deletion.</strong> The room, with every name, flag, word and score in it, is deleted from our server 24 hours after it was created. Nothing is kept after that, except the items listed next.</li>
+      <li><strong>What outlives a room.</strong> A marker with the room code, only to say "this room ended", for 7 days. A count of reports per day and room code, for 14 days. Daily and total counts with no identifiers, for 60 days (for example how many rooms had two players).</li>
+      <li><strong>Abuse limits.</strong> Creating, joining and reporting are limited per network address. The address is stored only as a one-way hash, for at most 2 days.</li>
+      <li><strong>Your secret key.</strong> Joining creates a random secret on your device (in the app's storage, or in your browser's local storage for the web page). Our server keeps only a one-way hash of it, so that nobody else can act as you. It is not linked to your identity.</li>
+      <li><strong>On your device.</strong> The app remembers the last 10 rooms you were in (code, topic text, your key) and the last name you used. Nothing else is saved on your device by the web page except your key for that room. Deleting the app, or clearing the site data in your browser, removes it.</li>
+      <li><strong>Reporting.</strong> "Report" in the app or on the page sends the room code and one reason (a bad name, a bad topic or something else). It sends no text and does not say who you are.</li>
+      <li><strong>Removing a player.</strong> The host can remove a player from a room.</li>
+    </ul>
+    <p>The web pages (wishword.app and <code>/r/CODE</code>) set no cookies, have no account and load no third-party script. Their only network calls are to our server and to PostHog for the statistics below.</p>
+
+    <h2>Daily words</h2>
+    <p>Daily words are 5 words, the same for everyone that day, made once a day by our server from a fixed list of topics. Your app asks for the words of your own calendar day and sends no identifier. Your score, streak and best streak stay on your device. When you finish, the app tells our server "one daily play finished", carrying nothing, only to add 1 to a daily count. Each network address can add at most 3 a day, stored as a one-way hash for 2 days.</p>
 
     <h2>Regions</h2>
-    <p>Anthropic does not offer its service in mainland China, Hong Kong and Macau. There the app does not offer AI categories, sends nothing for AI, and plays the classic themes, which work offline everywhere.</p>
+    <p>Anthropic does not offer its service in mainland China, Hong Kong and Macau. There the app does not offer AI categories, sends nothing for AI, and plays the classic themes, which work offline everywhere. If you use friend rooms or daily words there, they go through our server as described above.</p>
 
     <h2>Anonymous gameplay statistics</h2>
-    <p>Release builds send anonymous events to PostHog (servers in the EU) so we can see where the game is hard or confusing: for example a session starting, a category being picked, a word started, won or lost (with the number of misses and seconds), hints used, a round finished or left early, the timer and difficulty settings, Duel rounds, and whether a rating prompt was requested. Events say where a category came from (suggested, typed or classic) but never its text, never a letter you guessed, and never a word you typed.</p>
+    <p>Release builds send anonymous events to PostHog (servers in the EU) so we can see where the game is hard or confusing: for example a session starting, a category being picked, a word started, won or lost (with the number of misses and seconds), hints used, a round finished or left early, the timer and difficulty settings, Duel rounds, friend rooms (created, link shared, joined, started, finished, a word solved or lost with the time in coarse steps, a report), one phone games, daily words, gifts, the limit lines and the purchase screen, and whether a rating prompt was requested. Events say where a category came from (suggested, typed or classic) but never its text, never a letter you guessed, and never a word you typed, a room code or a player name. The room web page sends the same kind of events with a random identifier made when the page loads and not saved, and asks PostHog not to use the network address.</p>
     <p>Each event carries the app version, your language, your device's region setting, the device type and operating system. PostHog stores a random identifier in the app to count sessions; it is not linked to your name, account or advertising identifier and is not used to track you across apps or websites. PostHog estimates a country from the network address and then discards the address.</p>
 
     <h2>Crash reports and feedback</h2>
@@ -110,7 +88,7 @@
 
     <h2>What we do not collect</h2>
     <ul>
-      <li>No names, emails or contact information.</li>
+      <li>No emails or contact information. The only name is the one you type for a room, which is deleted with it.</li>
       <li>No precise location, and no location permission.</li>
       <li>No advertising identifiers, no tracking across apps or websites, and no ads.</li>
     </ul>
@@ -131,14 +109,15 @@
 
     <section id="es" lang="es">
     <h1>Política de privacidad</h1>
-    <p class="effective">Vigente desde: 10 de octubre de 2026</p>
+    <p class="effective">Vigente desde la versión 1.1 (enero de 2027)</p>
 
     <p class="lead">
       Wishword (antes WordGallows) es un juego de ahorcado de Juan Gracia. No hay cuentas ni anuncios, y tu progreso queda
       en tu dispositivo. Si activas las categorías con IA, la app envía tu idioma, la región configurada en tu dispositivo
       y las categorías que eliges o escribes a nuestro servidor, que le pide a Claude, la IA de Anthropic, crear categorías
       y palabras. La app también envía estadísticas de juego anónimas, informes de errores y los comentarios que decidas
-      mandar. Nada de esto se vincula con tu identidad, y la app no envía ningún identificador del dispositivo.
+      mandar. Si juegas en una sala con amigos, los demás ven el nombre que escribes y la bandera de tu país, y la sala se
+      borra a las 24 horas. Nada de esto se vincula con tu identidad, y la app no envía ningún identificador del dispositivo.
     </p>
 
     <h2>Lo que queda solo en tu dispositivo</h2>
@@ -159,13 +138,40 @@
     </ul>
     <p>No se envía nada más: ni nombre, ni correo, ni cuenta, ni contactos, ni ubicación, ni identificador publicitario o del dispositivo. No escribas datos personales en la caja de categorías.</p>
     <p><strong>Quién lo procesa:</strong> nuestro servidor, alojado en Cloudflare (que maneja datos de red como tu dirección IP para entregar las solicitudes), y Anthropic, PBC, que opera el modelo Claude. Según los términos comerciales de Anthropic, no puede entrenar sus modelos con estos datos. Anthropic borra las solicitudes a su API en un plazo de 30 días, salvo que una solicitud se marque por incumplir su política de uso o que la ley exija conservarla más tiempo.</p>
-    <p><strong>Qué guarda nuestro servidor:</strong> nunca el texto que escribes. Guarda un conteo diario de solicitudes por dirección de red, como un resumen criptográfico irreversible, que se borra a los 2 días; las palabras creadas para una categoría, bajo un resumen irreversible de la categoría, hasta 30 días; las categorías sugeridas del día por idioma y región, por un día aproximadamente; y un resumen irreversible de las categorías rechazadas, por 7 días.</p>
+    <p><strong>Qué guarda nuestro servidor:</strong> nunca el texto que escribes para las categorías con IA (las salas con amigos se explican más abajo). Guarda un conteo diario de solicitudes por dirección de red, como un resumen criptográfico irreversible, que se borra a los 2 días; las palabras creadas para una categoría, bajo un resumen irreversible de la categoría, hasta 30 días; las categorías sugeridas del día por idioma y región, por un día aproximadamente; y un resumen irreversible de las categorías rechazadas, por 7 días.</p>
+
+    <h2>Regalos</h2>
+    <p>Un regalo es un juego de 5 palabras sobre alguien. Si le pides a la IA que lo cree, los nombres, los recuerdos que escribes (hasta 400 caracteres), la ocasión y tu idioma van a nuestro servidor y de ahí a Anthropic, solo para crear las palabras. Nuestro servidor no los guarda. Anthropic puede conservar la solicitud por un tiempo limitado, como se explica arriba. Si escribes tú las 5 palabras, nada va a una IA; nuestro servidor solo las compara, junto con tu mensaje, con una lista de términos bloqueados y no las conserva.</p>
+    <p>El regalo terminado vive en el enlace que compartes, en la parte que sigue al <code>#</code>, que los navegadores no envían a ningún servidor. Cualquiera que tenga el enlace puede abrirlo. No pongas datos personales en un regalo.</p>
+
+    <h2>Compra</h2>
+    <p>Wishword Plus es una compra única que gestiona Apple. Nunca vemos tus datos de pago; la app solo sabe por Apple que la compra existe.</p>
+
+    <h2>Salas con amigos</h2>
+    <p>Las salas te dejan competir con amigos con las mismas 5 palabras, en la app o en una página web que se abre desde un enlace. No hay cuenta. Esto pasa con tus datos:</p>
+    <ul>
+      <li><strong>Tu nombre.</strong> Escribes un nombre de 1 a 16 caracteres. Todos en la sala lo ven. Nuestro servidor lo guarda solo dentro de esa sala.</li>
+      <li><strong>La bandera de tu país.</strong> Nuestro servidor lee el país de tu conexión (una estimación a partir de la dirección de red) y muestra su bandera junto a tu nombre a todos en la sala. Si el país no se conoce, se muestra un pequeño globo. Sin ciudad ni ubicación precisa.</li>
+      <li><strong>El tema.</strong> Si quien crea la sala escribe un tema, se envía a nuestro servidor y de ahí a Anthropic, igual que en las categorías con IA (ver arriba), y se muestra a la sala. De un tema clásico, su nombre y las 5 palabras van a nuestro servidor y a la sala, no a una IA.</li>
+      <li><strong>Las palabras, tu avance y tu puntaje</strong> se guardan en la sala para que la carrera y el podio funcionen.</li>
+      <li><strong>Borrado.</strong> La sala, con cada nombre, bandera, palabra y puntaje, se borra de nuestro servidor 24 horas después de crearse. No queda nada, salvo lo que sigue.</li>
+      <li><strong>Lo que sobrevive a una sala.</strong> Una marca con el código de la sala, solo para decir "esta sala terminó", por 7 días. Un conteo de reportes por día y código de sala, por 14 días. Conteos diarios y totales sin identificadores, por 60 días (por ejemplo, cuántas salas tuvieron dos jugadores).</li>
+      <li><strong>Límites contra abuso.</strong> Crear, entrar y reportar tienen un límite por dirección de red. La dirección se guarda solo como huella irreversible, como máximo 2 días.</li>
+      <li><strong>Tu clave secreta.</strong> Al entrar se crea un secreto aleatorio en tu dispositivo (en el almacenamiento de la app o en el almacenamiento local de tu navegador). Nuestro servidor guarda solo una huella irreversible, para que nadie más actúe como tú. No está vinculada a tu identidad.</li>
+      <li><strong>En tu dispositivo.</strong> La app recuerda las últimas 10 salas en que estuviste (código, texto del tema, tu clave) y el último nombre que usaste. La página web solo guarda tu clave de esa sala. Borrar la app, o los datos del sitio en tu navegador, lo elimina.</li>
+      <li><strong>Reportar.</strong> "Reportar" envía el código de la sala y un motivo (un nombre malo, un tema malo u otra cosa). No envía texto ni dice quién eres.</li>
+      <li><strong>Sacar a un jugador.</strong> Quien creó la sala puede sacar a un jugador.</li>
+    </ul>
+    <p>Las páginas web (wishword.app y <code>/r/CODIGO</code>) no usan cookies, no tienen cuenta y no cargan scripts de terceros. Solo se conectan con nuestro servidor y con PostHog para las estadísticas.</p>
+
+    <h2>Palabras diarias</h2>
+    <p>Las palabras diarias son 5 palabras, iguales para todos ese día, que nuestro servidor crea una vez al día desde una lista fija de temas. La app pide las palabras de tu propio día de calendario y no envía ningún identificador. Tu puntaje, racha y mejor racha se quedan en tu dispositivo. Al terminar, la app avisa al servidor "terminó una jugada diaria", sin enviar nada, solo para sumar 1 a un conteo. Cada dirección de red puede sumar como máximo 3 al día, guardada como huella irreversible por 2 días.</p>
 
     <h2>Regiones</h2>
-    <p>Anthropic no ofrece su servicio en China continental, Hong Kong ni Macao. Allí la app no ofrece categorías con IA, no envía nada para la IA y juega con los temas clásicos, que funcionan sin conexión en todas partes.</p>
+    <p>Anthropic no ofrece su servicio en China continental, Hong Kong ni Macao. Allí la app no ofrece categorías con IA, no envía nada para la IA y juega con los temas clásicos, que funcionan sin conexión en todas partes. Si usas allí las salas con amigos o las palabras diarias, pasan por nuestro servidor como se describe arriba.</p>
 
     <h2>Estadísticas de juego anónimas</h2>
-    <p>Las versiones publicadas envían eventos anónimos a PostHog (servidores en la UE) para ver dónde el juego resulta difícil o confuso: por ejemplo, el inicio de una sesión, la elección de una categoría, una palabra empezada, ganada o perdida (con la cantidad de fallos y segundos), las pistas usadas, una ronda terminada o abandonada, el modo con tiempo y la dificultad, las rondas del Duelo y si se pidió el aviso para calificar. Los eventos indican de dónde vino una categoría (sugerida, escrita o clásica), pero nunca su texto, ni las letras que probaste, ni las palabras que escribiste.</p>
+    <p>Las versiones publicadas envían eventos anónimos a PostHog (servidores en la UE) para ver dónde el juego resulta difícil o confuso: por ejemplo, el inicio de una sesión, la elección de una categoría, una palabra empezada, ganada o perdida (con la cantidad de fallos y segundos), las pistas usadas, una ronda terminada o abandonada, el modo con tiempo y la dificultad, las rondas del Duelo, las salas (creada, enlace compartido, alguien entra, empieza, termina, una palabra resuelta o perdida con el tiempo en rangos, un reporte), las partidas en un solo teléfono, las palabras diarias, los regalos, las líneas de límite y la pantalla de compra, y si se pidió el aviso para calificar. Los eventos indican de dónde vino una categoría (sugerida, escrita o clásica), pero nunca su texto, ni las letras que probaste, ni las palabras que escribiste, ni el código de una sala, ni el nombre de un jugador. La página web de las salas envía eventos del mismo tipo con un identificador aleatorio que se crea al cargar la página y no se guarda, y le pide a PostHog que no use la dirección de red.</p>
     <p>Cada evento lleva la versión de la app, tu idioma, la región configurada en tu dispositivo, el tipo de dispositivo y el sistema operativo. PostHog guarda en la app un identificador aleatorio para contar sesiones; no se vincula con tu nombre, cuenta ni identificador publicitario y no se usa para seguirte entre apps o sitios web. PostHog estima un país a partir de la dirección de red y después descarta la dirección.</p>
 
     <h2>Informes de errores y comentarios</h2>
@@ -176,7 +182,7 @@
 
     <h2>Lo que no recopilamos</h2>
     <ul>
-      <li>Nombres, correos ni datos de contacto.</li>
+      <li>Correos ni datos de contacto. El único nombre es el que escribes para una sala, que se borra con ella.</li>
       <li>Ubicación precisa; la app no pide permiso de ubicación.</li>
       <li>Identificadores publicitarios, seguimiento entre apps o sitios web, ni anuncios.</li>
     </ul>
