@@ -15,12 +15,12 @@
 
     <section id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective with version 1.1 (January 2027)</p>
+    <p class="effective">Effective 2 January 2027 (version 1.1)</p>
 
     <p class="lead">
       Wishword (formerly WordGallows) is a hangman game by Juan Gracia. There are no accounts and no ads, and your game
       progress stays on your device. If you turn on AI categories, the app sends your language, your region setting and
-      the categories you pick or type to our server, which asks Anthropic's Claude AI to make categories and words. The
+      the categories you pick or type to our server, which passes them to an AI provider to make categories and words. The
       app also sends anonymous gameplay statistics and crash reports, and any feedback you choose to send. If you play in a friend room, the people in it see the name you type and the flag
       of your country, and the room is deleted after 24 hours (a name or topic that someone reports is kept for 14 days). None of it is
       linked to your identity, and the app sends no device identifier.
@@ -37,17 +37,17 @@
 
     <h2>AI categories (optional)</h2>
     <p>The app asks before AI categories are used for the first time. Until you agree, nothing below is sent, and you can turn it off at any time in Settings.</p>
-    <p><strong>What is sent</strong>, from your device to our server (a Cloudflare Worker) and from there to Anthropic:</p>
+    <p><strong>What is sent</strong>, from your device to our server (a Cloudflare Worker) and from there to our AI provider:</p>
     <ul>
       <li>For fresh category suggestions: your app language and your device's region setting (for example "Spanish, Mexico").</li>
       <li>For words: the category you picked or typed (up to 40 characters), including the categories players type in Duel, the difficulty, the language, and the words already played in that round so they do not repeat.</li>
     </ul>
     <p>Nothing else is sent: no name, email, account, contacts, location, advertising identifier or device identifier. Please do not type personal information into the category box.</p>
-    <p><strong>Who processes it:</strong> our server, hosted by Cloudflare (which handles network data such as your IP address to deliver requests), and Anthropic, PBC, which runs the Claude model. Under Anthropic's commercial terms it may not train its models on this data. Anthropic deletes API requests within 30 days, unless a request is flagged for violating its usage policy or the law requires longer retention.</p>
+    <p><strong>Who processes it:</strong> our server, hosted by Cloudflare (which handles network data such as your IP address to deliver requests), and our AI provider, which runs the model. Under its commercial terms it may not train its models on this data. It deletes API requests within 30 days, unless a request is flagged for violating its usage policy or the law requires longer retention.</p>
     <p><strong>What our server keeps:</strong> never the text you type for AI categories (the exception is friend rooms, explained below). It keeps a daily request count per network address, stored as a one-way hash and deleted after 2 days; words it created for a category, under a one-way hash of the category, for up to 30 days; the day's suggested categories per language and region, for about a day; and a one-way hash of categories that were refused, for 7 days.</p>
 
     <h2>Gifts</h2>
-    <p>A gift is a 5-word puzzle about someone. If you ask AI to make it, the names, the memories you type (up to 400 characters), the occasion and your language go to our server and from there to Anthropic, only to make the words. Our server does not save them. Anthropic may keep the request for a limited time, as explained above. If you write the 5 words yourself, nothing goes to an AI; our server only checks them and your message against a list of blocked terms, and does not keep them.</p>
+    <p>A gift is a 5-word puzzle about someone. If you ask AI to make it, the names, the memories you type (up to 400 characters), the occasion and your language go to our server and from there to our AI provider, only to make the words. Our server does not save them. The provider may keep the request for a limited time, as explained above. If you write the 5 words yourself, nothing goes to an AI; our server only checks them and your message against a list of blocked terms, and does not keep them.</p>
     <p>The finished gift lives in the link you share, in the part after the <code>#</code>, which browsers do not send to any server. Anyone who has the link can open it. Please do not put personal information in a gift.</p>
 
     <h2>Purchase</h2>
@@ -58,7 +58,7 @@
     <ul>
       <li><strong>Your name.</strong> You type a name of 1 to 16 characters. Everyone in the room sees it. Our server keeps it only inside that room.</li>
       <li><strong>Your country flag.</strong> Our server reads the country of your connection (an estimate from the network address) and shows its flag next to your name to everyone in the room. If the country is unknown, a small globe is shown. No city or precise location.</li>
-      <li><strong>The topic.</strong> If the host types a topic, it is sent to our server and from it to Anthropic, the same as for AI categories (see above), and shown to the room. For a classic topic, its name and the 5 words go to our server and the room, not to an AI.</li>
+      <li><strong>The topic.</strong> If the host types a topic, it is sent to our server and from it to our AI provider, the same as for AI categories (see above), and shown to the room. For a classic topic, its name and the 5 words go to our server and the room, not to an AI.</li>
       <li><strong>The words, your progress and your score</strong> are kept in the room, so the race and the podium work.</li>
       <li><strong>Deletion.</strong> The room, with every name, flag, word and score in it, is deleted from our server 24 hours after it was created. Nothing is kept after that, except the items listed next.</li>
       <li><strong>What outlives a room.</strong> A marker with the room code, only to say "this room ended", for 7 days. Reports, if a player sends one: the room code, the time, the reason, the language, and the name or topic that was reported, for 14 days, so that we can act on them. Daily and total counts with no identifiers, for 60 days (for example how many rooms had two players).</li>
@@ -74,7 +74,7 @@
     <p>Daily words are 5 words, the same for everyone that day, made once a day by our server from a fixed list of topics. Your app asks for the words of your own calendar day and sends no identifier. Your score, streak and best streak stay on your device. When you finish, the app tells our server "one daily play finished", carrying nothing, only to add 1 to a daily count. Each network address can add at most 3 a day, stored as a one-way hash for 2 days.</p>
 
     <h2>Regions</h2>
-    <p>Anthropic does not offer its service in mainland China, Hong Kong and Macau. There the app does not offer AI categories, sends nothing for AI, and plays the classic themes, which work offline everywhere. If you use friend rooms or daily words there, they go through our server as described above.</p>
+    <p>Our AI provider does not offer its service in mainland China, Hong Kong and Macau. There the app does not offer AI categories, sends nothing for AI, and plays the classic themes, which work offline everywhere. If you use friend rooms or daily words there, they go through our server as described above.</p>
 
     <h2>Anonymous gameplay statistics</h2>
     <p>Release builds send anonymous events to PostHog (servers in the EU) so we can see where the game is hard or confusing: for example a session starting, a category being picked, a word started, won or lost (with the number of misses and seconds), hints used, a round finished or left early, the timer and difficulty settings, Duel rounds, friend rooms (created, link shared, joined, started, finished, a word solved or lost with the time in coarse steps, a report and its reason), one phone games, daily words, gifts, the limit lines, the purchase screen and the result of a purchase (started, completed, cancelled, failed or restored; no payment details), and whether a rating prompt was requested. Events say where a category came from (suggested, typed or classic) but never its text, never a letter you guessed, and never a word you typed, a room code or a player name. The room web page sends the same kind of events with a random identifier made when the page loads and not saved, and asks PostHog not to use the network address.</p>
@@ -109,12 +109,12 @@
 
     <section id="es" lang="es">
     <h1>Política de privacidad</h1>
-    <p class="effective">Vigente desde la versión 1.1 (enero de 2027)</p>
+    <p class="effective">Vigente desde el 2 de enero de 2027 (versión 1.1)</p>
 
     <p class="lead">
       Wishword (antes WordGallows) es un juego de ahorcado de Juan Gracia. No hay cuentas ni anuncios, y tu progreso queda
       en tu dispositivo. Si activas las categorías con IA, la app envía tu idioma, la región configurada en tu dispositivo
-      y las categorías que eliges o escribes a nuestro servidor, que le pide a Claude, la IA de Anthropic, crear categorías
+      y las categorías que eliges o escribes a nuestro servidor, que se las pasa a un proveedor de IA para crear categorías
       y palabras. La app también envía estadísticas de juego anónimas, informes de errores y los comentarios que decidas
       mandar. Si juegas en una sala con amigos, los demás ven el nombre que escribes y la bandera de tu país, y la sala se
       borra a las 24 horas (el nombre o el tema que alguien reporta se guarda 14 días). Nada de esto se vincula con tu identidad, y la app no envía ningún identificador del dispositivo.
@@ -131,17 +131,17 @@
 
     <h2>Categorías con IA (opcional)</h2>
     <p>La app te pregunta antes de usar las categorías con IA por primera vez. Hasta que aceptes, no se envía nada de lo que sigue, y puedes desactivarlas cuando quieras en Ajustes.</p>
-    <p><strong>Qué se envía</strong>, desde tu dispositivo a nuestro servidor (un Cloudflare Worker) y de ahí a Anthropic:</p>
+    <p><strong>Qué se envía</strong>, desde tu dispositivo a nuestro servidor (un Cloudflare Worker) y de ahí a nuestro proveedor de IA:</p>
     <ul>
       <li>Para sugerir categorías: el idioma de la app y la región configurada en tu dispositivo (por ejemplo, "español, México").</li>
       <li>Para crear palabras: la categoría que elegiste o escribiste (hasta 40 caracteres), incluidas las que se escriben en el Duelo, la dificultad, el idioma y las palabras ya jugadas en esa ronda, para que no se repitan.</li>
     </ul>
     <p>No se envía nada más: ni nombre, ni correo, ni cuenta, ni contactos, ni ubicación, ni identificador publicitario o del dispositivo. No escribas datos personales en la caja de categorías.</p>
-    <p><strong>Quién lo procesa:</strong> nuestro servidor, alojado en Cloudflare (que maneja datos de red como tu dirección IP para entregar las solicitudes), y Anthropic, PBC, que opera el modelo Claude. Según los términos comerciales de Anthropic, no puede entrenar sus modelos con estos datos. Anthropic borra las solicitudes a su API en un plazo de 30 días, salvo que una solicitud se marque por incumplir su política de uso o que la ley exija conservarla más tiempo.</p>
+    <p><strong>Quién lo procesa:</strong> nuestro servidor, alojado en Cloudflare (que maneja datos de red como tu dirección IP para entregar las solicitudes), y nuestro proveedor de IA, que opera el modelo. Según sus términos comerciales, no puede entrenar sus modelos con estos datos. Borra las solicitudes a su API en un plazo de 30 días, salvo que una solicitud se marque por incumplir su política de uso o que la ley exija conservarla más tiempo.</p>
     <p><strong>Qué guarda nuestro servidor:</strong> nunca el texto que escribes para las categorías con IA (la excepción son las salas con amigos, que se explican más abajo). Guarda un conteo diario de solicitudes por dirección de red, como un resumen criptográfico irreversible, que se borra a los 2 días; las palabras creadas para una categoría, bajo un resumen irreversible de la categoría, hasta 30 días; las categorías sugeridas del día por idioma y región, por un día aproximadamente; y un resumen irreversible de las categorías rechazadas, por 7 días.</p>
 
     <h2>Regalos</h2>
-    <p>Un regalo es un juego de 5 palabras sobre alguien. Si le pides a la IA que lo cree, los nombres, los recuerdos que escribes (hasta 400 caracteres), la ocasión y tu idioma van a nuestro servidor y de ahí a Anthropic, solo para crear las palabras. Nuestro servidor no los guarda. Anthropic puede conservar la solicitud por un tiempo limitado, como se explica arriba. Si escribes tú las 5 palabras, nada va a una IA; nuestro servidor solo las compara, junto con tu mensaje, con una lista de términos bloqueados y no las conserva.</p>
+    <p>Un regalo es un juego de 5 palabras sobre alguien. Si le pides a la IA que lo cree, los nombres, los recuerdos que escribes (hasta 400 caracteres), la ocasión y tu idioma van a nuestro servidor y de ahí a nuestro proveedor de IA, solo para crear las palabras. Nuestro servidor no los guarda. El proveedor puede conservar la solicitud por un tiempo limitado, como se explica arriba. Si escribes tú las 5 palabras, nada va a una IA; nuestro servidor solo las compara, junto con tu mensaje, con una lista de términos bloqueados y no las conserva.</p>
     <p>El regalo terminado vive en el enlace que compartes, en la parte que sigue al <code>#</code>, que los navegadores no envían a ningún servidor. Cualquiera que tenga el enlace puede abrirlo. No pongas datos personales en un regalo.</p>
 
     <h2>Compra</h2>
@@ -152,7 +152,7 @@
     <ul>
       <li><strong>Tu nombre.</strong> Escribes un nombre de 1 a 16 caracteres. Todos en la sala lo ven. Nuestro servidor lo guarda solo dentro de esa sala.</li>
       <li><strong>La bandera de tu país.</strong> Nuestro servidor lee el país de tu conexión (una estimación a partir de la dirección de red) y muestra su bandera junto a tu nombre a todos en la sala. Si el país no se conoce, se muestra un pequeño globo. Sin ciudad ni ubicación precisa.</li>
-      <li><strong>El tema.</strong> Si quien crea la sala escribe un tema, se envía a nuestro servidor y de ahí a Anthropic, igual que en las categorías con IA (ver arriba), y se muestra a la sala. De un tema clásico, su nombre y las 5 palabras van a nuestro servidor y a la sala, no a una IA.</li>
+      <li><strong>El tema.</strong> Si quien crea la sala escribe un tema, se envía a nuestro servidor y de ahí a nuestro proveedor de IA, igual que en las categorías con IA (ver arriba), y se muestra a la sala. De un tema clásico, su nombre y las 5 palabras van a nuestro servidor y a la sala, no a una IA.</li>
       <li><strong>Las palabras, tu avance y tu puntaje</strong> se guardan en la sala para que la carrera y el podio funcionen.</li>
       <li><strong>Borrado.</strong> La sala, con cada nombre, bandera, palabra y puntaje, se borra de nuestro servidor 24 horas después de crearse. No queda nada, salvo lo que sigue.</li>
       <li><strong>Lo que sobrevive a una sala.</strong> Una marca con el código de la sala, solo para decir "esta sala terminó", por 7 días. Los reportes, si un jugador envía uno: el código de la sala, la hora, el motivo, el idioma y el nombre o el tema reportado, por 14 días, para poder actuar. Conteos diarios y totales sin identificadores, por 60 días (por ejemplo, cuántas salas tuvieron dos jugadores).</li>
@@ -168,7 +168,7 @@
     <p>Las palabras diarias son 5 palabras, iguales para todos ese día, que nuestro servidor crea una vez al día desde una lista fija de temas. La app pide las palabras de tu propio día de calendario y no envía ningún identificador. Tu puntaje, racha y mejor racha se quedan en tu dispositivo. Al terminar, la app avisa al servidor "terminó una jugada diaria", sin enviar nada, solo para sumar 1 a un conteo. Cada dirección de red puede sumar como máximo 3 al día, guardada como huella irreversible por 2 días.</p>
 
     <h2>Regiones</h2>
-    <p>Anthropic no ofrece su servicio en China continental, Hong Kong ni Macao. Allí la app no ofrece categorías con IA, no envía nada para la IA y juega con los temas clásicos, que funcionan sin conexión en todas partes. Si usas allí las salas con amigos o las palabras diarias, pasan por nuestro servidor como se describe arriba.</p>
+    <p>Nuestro proveedor de IA no ofrece su servicio en China continental, Hong Kong ni Macao. Allí la app no ofrece categorías con IA, no envía nada para la IA y juega con los temas clásicos, que funcionan sin conexión en todas partes. Si usas allí las salas con amigos o las palabras diarias, pasan por nuestro servidor como se describe arriba.</p>
 
     <h2>Estadísticas de juego anónimas</h2>
     <p>Las versiones publicadas envían eventos anónimos a PostHog (servidores en la UE) para ver dónde el juego resulta difícil o confuso: por ejemplo, el inicio de una sesión, la elección de una categoría, una palabra empezada, ganada o perdida (con la cantidad de fallos y segundos), las pistas usadas, una ronda terminada o abandonada, el modo con tiempo y la dificultad, las rondas del Duelo, las salas (creada, enlace compartido, alguien entra, empieza, termina, una palabra resuelta o perdida con el tiempo en rangos, un reporte y su motivo), las partidas en un solo teléfono, las palabras diarias, los regalos, las líneas de límite, la pantalla de compra y el resultado de una compra (empezada, completada, cancelada, fallida o restaurada; sin datos de pago), y si se pidió el aviso para calificar. Los eventos indican de dónde vino una categoría (sugerida, escrita o clásica), pero nunca su texto, ni las letras que probaste, ni las palabras que escribiste, ni el código de una sala, ni el nombre de un jugador. La página web de las salas envía eventos del mismo tipo con un identificador aleatorio que se crea al cargar la página y no se guarda, y le pide a PostHog que no use la dirección de red.</p>
