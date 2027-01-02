@@ -4,92 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
-  <title>Wishword: AI hangman on any topic</title>
-  <meta name="description" content="Wishword is a word-guessing game that generates fresh themed words with hints and fun facts, and plays offline too." />
-  <style>
-    :root {
-      --bg: #050510;
-      --surface: #0F0F22;
-      --text: #ECEBF5;
-      --text-secondary: #8E8CA8;
-      --green: #00FF88;
-      --purple: #B14AED;
-      --border: #21213E;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
-    .brand {
-      display: inline-block;
-      font-weight: 700;
-      font-size: 14px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      background: linear-gradient(90deg, var(--green), var(--purple));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      margin-bottom: 10px;
-    }
-    h1 { font-size: 40px; margin: 0 0 12px; line-height: 1.1; }
-    .tagline { color: var(--text-secondary); font-size: 18px; margin-bottom: 36px; }
-    h2 { font-size: 20px; margin: 40px 0 10px; }
-    p, li { color: var(--text); }
-    ul { padding-left: 22px; }
-    li { margin: 8px 0; }
-    .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px; }
-    .links a {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .links a:hover { border-color: var(--green); }
-    a { color: var(--green); }
-    footer { margin-top: 56px; color: var(--text-secondary); font-size: 14px; border-top: 1px solid var(--border); padding-top: 20px; }
-  </style>
+  <title>Wishword: online hangman with friends</title>
+  <meta name="description" content="Play hangman online with friends. Send one link, everyone gets the same 5 words. Friends join in the browser, no account." />
+  <link rel="canonical" href="https://wishword.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Who wins? Hangman with friends" />
+  <meta property="og:description" content="The same 5 words for everyone. Join in the browser, no app." />
+  <meta property="og:url" content="https://wishword.app/" />
+  <meta property="og:image" content="https://juangracia.github.io/wordgallows-site/og.jpg" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="wrap">
-    <span class="brand">Wishword</span>
-    <h1>The Word Game That Never Runs Out</h1>
-    <p class="tagline">Guess letter by letter through fresh themed words, each with a hint and a fun fact. Build streaks, level up, and play offline.</p>
+    <p class="brand"><a href="https://wishword.app/">Wishword</a></p>
 
-    <h2>What it does</h2>
-    <ul>
-      <li>Generates new themed words on demand, each with a hint and a fun fact.</li>
-      <li>Lets you pick a theme and difficulty for every round.</li>
-      <li>Tracks streaks, XP, coins, and daily challenges.</li>
-      <li>Plays offline with a built-in word library when you have no connection.</li>
-    </ul>
-
-    <h2>Private by design</h2>
-    <p>
-      Wishword has no accounts and no ads. AI categories are optional and send only your language,
-      region setting and the category, never anything about you. Anonymous gameplay statistics and
-      crash reports help us fix problems. See the Privacy Policy for the details.
-    </p>
-
-    <div class="links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-      <a href="mailto:juanmgracia@gmail.com">Contact</a>
+    <section lang="en">
+    <h1>Online hangman with your friends</h1>
+    <p>Send one link and everyone gets the same 5 words. Friends join in the browser: no app, no account. The best score wins.</p>
+    <div class="cta">
+      <a href="https://apps.apple.com/app/id6776282645"><img class="badge" src="badge-en.svg" alt="Download on the App Store" /></a>
+      <a class="btn" href="https://wishword.app/?l=en">I have a room code</a>
     </div>
+    <p class="soft">Joining is free. The host needs an iPhone or iPad and has 3 free rooms in total.</p>
+    </section>
 
-    <footer>
-      &copy; 2026 Juan Gracia. Wishword.
-    </footer>
+    <section lang="es">
+    <h2>Ahorcado en línea con tus amigos</h2>
+    <p>Envía un enlace y todos reciben las mismas 5 palabras. Tus amigos entran desde el navegador: sin app y sin cuenta. Gana el mejor puntaje.</p>
+    <div class="cta">
+      <a href="https://apps.apple.com/app/id6776282645"><img class="badge" src="badge-es.svg" alt="Descárgalo en el App Store" /></a>
+      <a class="btn" href="https://wishword.app/?l=es">Tengo un código de sala</a>
+    </div>
+    <p class="soft">Entrar es gratis. Quien crea la sala necesita un iPhone o iPad y tiene 3 salas gratis en total.</p>
+    </section>
+
+    <section lang="pt">
+    <h2>Forca online com seus amigos</h2>
+    <p>Envie um link e todos recebem as mesmas 5 palavras. Seus amigos entram pelo navegador: sem app e sem conta. Vence a melhor pontuação.</p>
+    <div class="cta">
+      <a href="https://apps.apple.com/app/id6776282645"><img class="badge" src="badge-pt.svg" alt="Baixar na App Store" /></a>
+      <a class="btn" href="https://wishword.app/?l=pt">Tenho um código de sala</a>
+    </div>
+    <p class="soft">Entrar é grátis. Quem cria a sala precisa de um iPhone ou iPad e tem 3 salas grátis no total.</p>
+    </section>
+
+    <footer><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a><br />&copy; 2026 Juan Gracia. Wishword.</footer>
   </main>
 </body>
 </html>
